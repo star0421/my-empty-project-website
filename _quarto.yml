@@ -1,15 +1,19 @@
-project:
-  type: website
-  output-dir: _site
-
 website:
-  title: "霍晶晶的个人网站"
+  title: "star0421的个人网站"  # 改成你的名字
+  site-url: "https://star0421.github.io/仓库名"  # 改成你的GitHub用户名
+  
   navbar:
     left:
       - href: index.qmd
         text: 首页
       - href: about.qmd
         text: 关于我
-  output:
-    html:
-      theme: cosmo
+    
+    right:
+      - icon: github
+        href: https://github.com/star0421  # 改成你的GitHub
+      - text: "简历"
+        href: resume.qmd
+
+  page-footer:
+    center: "© 2025 star0421. 使用 Quarto 构建"  # 改成你的名字
